@@ -6,9 +6,9 @@ Aquí junté los tres problemas que escogí para la evidencia: uno de ordenamien
 
 | Problema | Tema | La idea en una línea | Complejidad | LeetCode | Video |
 |---|---|---|---|---|---|
-| [1502 · Can Make Arithmetic Progression From Sequence](#1502--can-make-arithmetic-progression-from-sequence) | Ordenamiento | Ordenar y revisar que todos los vecinos tengan la misma diferencia | O(n log n) | Accepted 116/116 | [Ver](#) |
-| [1047 · Remove All Adjacent Duplicates In String](#1047--remove-all-adjacent-duplicates-in-string) | Estructura lineal: pila | Cada letra se cancela con el tope de la pila si son iguales | O(n) | Accepted 106/106 | [Ver](#) |
-| [700 · Search in a Binary Search Tree](#700--search-in-a-binary-search-tree) | Estructura no lineal: BST | Bajar a la izquierda o a la derecha según el valor | O(h) | Accepted 36/36 | [Ver](#) |
+| [1502 · Can Make Arithmetic Progression From Sequence](#1502--can-make-arithmetic-progression-from-sequence) | Ordenamiento | Ordenar y revisar que todos los vecinos tengan la misma diferencia | O(n log n) | Accepted 116/116 | [Ver](https://drive.google.com/file/d/1E6LQ0sFAk4PLTJnoFOty_Br5p2eWgkPK/view?usp=sharing) |
+| [1047 · Remove All Adjacent Duplicates In String](#1047--remove-all-adjacent-duplicates-in-string) | Estructura lineal: pila | Cada letra se cancela con el tope de la pila si son iguales | O(n) | Accepted 106/106 | [Ver](https://drive.google.com/file/d/10Zgy_giTXVJ9aFHgic3wJsFjJOPWpYaQ/view?usp=sharing) |
+| [700 · Search in a Binary Search Tree](#700--search-in-a-binary-search-tree) | Estructura no lineal: BST | Bajar a la izquierda o a la derecha según el valor | O(h) | Accepted 36/36 | [Ver](https://drive.google.com/file/d/1hbSI57mEVJ-QALskpUqTUAH1SylN-YLg/view?usp=sharing) |
 
 ---
 
