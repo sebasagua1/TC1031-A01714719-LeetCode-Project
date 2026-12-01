@@ -102,3 +102,9 @@ public:
 | **SICT0301** · Las soluciones pasan todas las pruebas | Los tres problemas dieron Accepted en LeetCode y el envío aparece al final de cada video. |
 | **SICT0302** · Elegir el algoritmo o la estructura adecuada | La sección "¿Por qué…?" de cada problema. |
 | **SICT0303** · Explicar la teoría | "Cómo lo pensé" y "Complejidad" de cada problema. |
+
+---
+
+## Carpeta de los videos
+
+Si algún enlace de arriba no abre, los tres videos también están en esta [carpeta de Google Drive](https://drive.google.com/drive/folders/1HnkfONXM4O5VD0hekPR5PnuoTTPAWLLk?usp=sharing).
