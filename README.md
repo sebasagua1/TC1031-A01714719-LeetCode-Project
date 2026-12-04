@@ -9,7 +9,7 @@ Aquí junté los problemas que escogí para la evidencia: uno de ordenamiento, u
 | [1502 · Can Make Arithmetic Progression From Sequence](#1502--can-make-arithmetic-progression-from-sequence) | Ordenamiento | Ordenar y revisar que todos los vecinos tengan la misma diferencia | O(n log n) | Accepted 116/116 | [Ver](https://drive.google.com/file/d/1E6LQ0sFAk4PLTJnoFOty_Br5p2eWgkPK/view?usp=sharing) |
 | [1047 · Remove All Adjacent Duplicates In String](#1047--remove-all-adjacent-duplicates-in-string) | Estructura lineal: pila | Cada letra se cancela con el tope de la pila si son iguales | O(n) | Accepted 106/106 | [Ver](https://drive.google.com/file/d/10Zgy_giTXVJ9aFHgic3wJsFjJOPWpYaQ/view?usp=sharing) |
 | [700 · Search in a Binary Search Tree](#700--search-in-a-binary-search-tree) | Estructura no lineal: BST | Bajar a la izquierda o a la derecha según el valor | O(h) | Accepted 36/36 | [Ver](https://drive.google.com/file/d/1hbSI57mEVJ-QALskpUqTUAH1SylN-YLg/view?usp=sharing) |
-| [701 · Insert into a Binary Search Tree](#701--insert-into-a-binary-search-tree) | Estructura no lineal: BST (Medium) | Bajar por el árbol hasta un hueco y colgar ahí el nodo nuevo | O(h) | Accepted 36/36 | Pendiente |
+| [701 · Insert into a Binary Search Tree](#701--insert-into-a-binary-search-tree) | Estructura no lineal: BST (Medium) | Bajar por el árbol hasta un hueco y colgar ahí el nodo nuevo | O(h) | Accepted 36/36 | [Ver](https://drive.google.com/file/d/1at-Ggw5vRy1VxfIKiekKuhIgtNuyX8fF/view?usp=sharing) |
 
 ---
 
